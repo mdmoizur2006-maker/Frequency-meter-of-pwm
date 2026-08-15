@@ -1,2 +1,2 @@
 # Frequency-meter-of-pwm
-is measure up 1MHz
+it's measure up 1MHz
